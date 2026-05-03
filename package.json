@@ -1,0 +1,23 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Day - 5 -> Validation & Frontend Integration",
+  "author": {
+    "email": "harshitostwal1234@gmail.com",
+    "name": "Harshit Ostwal",
+    "url": "https://github.com/harshit-ostwal"
+  },
+  "type": "commonjs",
+  "main": "src/index.js",
+  "private": true,
+  "scripts": {
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.1",
+    "nodemon": "^3.1.14"
+  }
+}
